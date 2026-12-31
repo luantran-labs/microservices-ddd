@@ -136,13 +136,3 @@ Some Front Desk integration tests need LocalDB.
 **RabbitMQ with the apps connected**
 
 ![RabbitMQ overview](docs/images/rabbitmq-overview.png)
-
-## My changes to the original sample
-
-- Referenced `SharedKernel` as a local project instead of a published NuGet package.
-- Upgraded the Front Desk UI to Telerik UI for Blazor 14 and fixed the breaking changes.
-- Renamed the shared namespaces, packages and databases to Contoso.
-
-## Credits
-
-Based on [pluralsight-ddd-fundamentals](https://github.com/ardalis/pluralsight-ddd-fundamentals) by [Steve Smith](https://www.pluralsight.com/authors/steve-smith) and [Julie Lerman](https://www.pluralsight.com/authors/julie-lerman), the sample for their course [Domain-Driven Design Fundamentals](https://www.pluralsight.com/courses/fundamentals-domain-driven-design). The original architecture and domain design are theirs.
