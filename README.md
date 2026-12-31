@@ -4,7 +4,6 @@ A distributed veterinary clinic system. Front desk staff schedule appointments, 
 
 The system is split into three bounded contexts that communicate through RabbitMQ.
 
-![Front Desk schedule](docs/images/frontdesk-schedule.png)
 
 ## Architecture
 
@@ -127,7 +126,9 @@ dotnet test SharedKernel/SharedKernel.sln
 
 Some Front Desk integration tests need LocalDB.
 
-## More screenshots
+## Screenshots
+
+![Front Desk schedule](docs/images/frontdesk-schedule.png)
 
 **Front Desk API in Swagger**
 
