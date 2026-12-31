@@ -2,7 +2,7 @@
 
 A distributed veterinary clinic system. Front desk staff schedule appointments, clients confirm them by email, and the schedule updates in real time.
 
-The system is split into three bounded contexts that communicate through RabbitMQ. It is a learning project based on the sample from the Pluralsight course *Domain-Driven Design Fundamentals* (see [Credits](#credits)).
+The system is split into three bounded contexts that communicate through RabbitMQ.
 
 ![Front Desk schedule](docs/images/frontdesk-schedule.png)
 
