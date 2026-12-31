@@ -7,7 +7,7 @@ using FrontDesk.Core.ScheduleAggregate;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Http.HttpResults;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel.Interfaces;
 using IMapper = AutoMapper.IMapper;
 
 namespace FrontDesk.Api.ScheduleEndpoints

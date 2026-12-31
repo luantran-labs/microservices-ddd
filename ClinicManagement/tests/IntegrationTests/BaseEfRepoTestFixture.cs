@@ -4,7 +4,7 @@ using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Moq;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel.Interfaces;
 using Xunit;
 
 namespace IntegrationTests

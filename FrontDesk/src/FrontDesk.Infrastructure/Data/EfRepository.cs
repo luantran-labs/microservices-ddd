@@ -1,5 +1,5 @@
 ﻿using Ardalis.Specification.EntityFrameworkCore;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel.Interfaces;
 
 namespace FrontDesk.Infrastructure.Data
 {

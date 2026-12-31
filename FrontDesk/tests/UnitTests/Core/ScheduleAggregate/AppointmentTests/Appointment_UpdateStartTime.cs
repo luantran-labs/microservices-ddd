@@ -1,6 +1,6 @@
 ﻿using System;
 using FrontDesk.Core.SyncedAggregates;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 using UnitTests.Builders;
 using Xunit;
 

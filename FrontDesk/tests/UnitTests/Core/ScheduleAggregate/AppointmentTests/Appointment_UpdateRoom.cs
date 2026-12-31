@@ -2,7 +2,7 @@
 using AutoFixture;
 using AutoFixture.Kernel;
 using FrontDesk.Core.Events;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 using Xunit;
 using FrontDesk.Core.ScheduleAggregate;
 

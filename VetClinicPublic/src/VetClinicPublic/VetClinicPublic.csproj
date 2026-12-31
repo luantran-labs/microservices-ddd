@@ -21,13 +21,13 @@
     <PackageReference Include="MassTransit.RabbitMQ" />
     <PackageReference Include="MediatR" />
     <PackageReference Include="Newtonsoft.Json" />
-    <PackageReference Include="PluralsightDdd.SharedKernel" />
     <PackageReference Include="RabbitMQ.Client.Core.DependencyInjection" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Content\" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\..\..\SharedKernel\src\ContosoDdd.SharedKernel\ContosoDdd.SharedKernel.csproj" />
     <ProjectReference Include="..\..\..\FrontDesk\src\FrontDesk.Contracts\FrontDesk.Contracts.csproj" />
     <ProjectReference Include="..\VetClinicPublic.Contracts\VetClinicPublic.Contracts.csproj" />
   </ItemGroup>

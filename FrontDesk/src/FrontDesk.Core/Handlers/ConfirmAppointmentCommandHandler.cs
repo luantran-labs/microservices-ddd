@@ -7,7 +7,7 @@ using FrontDesk.Core.ScheduleAggregate;
 using FrontDesk.Core.ScheduleAggregate.Specifications;
 using MediatR;
 using Microsoft.Extensions.Logging;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel.Interfaces;
 
 namespace FrontDesk.Core.Handlers
 {

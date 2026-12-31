@@ -11,7 +11,7 @@ using FrontDesk.Core.SyncedAggregates;
 using FrontDesk.Core.ValueObjects;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 
 namespace FrontDesk.Infrastructure.Data
 {

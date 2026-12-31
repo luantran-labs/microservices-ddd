@@ -35,7 +35,6 @@
     <PackageReference Include="FastEndpoints.Swagger" />
     <PackageReference Include="Microsoft.AspNetCore.SignalR.Core" />
     <PackageReference Include="MediatR" />
-    <PackageReference Include="PluralsightDdd.SharedKernel" />
     <PackageReference Include="SixLabors.ImageSharp" />
     <PackageReference Include="Swashbuckle.AspNetCore" />
     <PackageReference Include="Swashbuckle.AspNetCore.Annotations" />
@@ -47,6 +46,7 @@
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\..\..\SharedKernel\src\ContosoDdd.SharedKernel\ContosoDdd.SharedKernel.csproj" />
     <ProjectReference Include="..\ClinicManagement.BlazorShared\ClinicManagement.BlazorShared.csproj" />
     <ProjectReference Include="..\ClinicManagement.Contracts\ClinicManagement.Contracts.csproj" />
     <ProjectReference Include="..\ClinicManagement.Infrastructure\ClinicManagement.Infrastructure.csproj" />

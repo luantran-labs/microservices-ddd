@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 using ClinicManagement.Core.Aggregates;
 using MediatR;
 using Microsoft.EntityFrameworkCore;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 
 namespace ClinicManagement.Infrastructure.Data
 {

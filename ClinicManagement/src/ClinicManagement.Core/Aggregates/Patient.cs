@@ -1,5 +1,5 @@
 ﻿using ClinicManagement.Core.ValueObjects;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 
 namespace ClinicManagement.Core.Aggregates
 {

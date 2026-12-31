@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VetClinicPublic.Contracts",
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrontDesk.Contracts", "..\FrontDesk\src\FrontDesk.Contracts\FrontDesk.Contracts.csproj", "{BC7AFE92-B775-40FA-A3DA-F322B881506F}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ContosoDdd.SharedKernel", "..\SharedKernel\src\ContosoDdd.SharedKernel\ContosoDdd.SharedKernel.csproj", "{1B00F252-C484-4B6B-8D97-446BD59524EC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -31,6 +33,10 @@ Global
 		{BC7AFE92-B775-40FA-A3DA-F322B881506F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BC7AFE92-B775-40FA-A3DA-F322B881506F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BC7AFE92-B775-40FA-A3DA-F322B881506F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B00F252-C484-4B6B-8D97-446BD59524EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B00F252-C484-4B6B-8D97-446BD59524EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B00F252-C484-4B6B-8D97-446BD59524EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B00F252-C484-4B6B-8D97-446BD59524EC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -39,6 +45,7 @@ Global
 		{AAE803E2-C4B7-4A07-861C-21E81B772365} = {855DD11F-7B21-4DDF-AE8F-FC5E3AE65E82}
 		{FC51FCAF-90B4-419C-92DE-C43647745ECA} = {855DD11F-7B21-4DDF-AE8F-FC5E3AE65E82}
 		{BC7AFE92-B775-40FA-A3DA-F322B881506F} = {855DD11F-7B21-4DDF-AE8F-FC5E3AE65E82}
+		{1B00F252-C484-4B6B-8D97-446BD59524EC} = {855DD11F-7B21-4DDF-AE8F-FC5E3AE65E82}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {1B162917-0757-44A7-9348-554082BB3DCE}

@@ -3,8 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using Ardalis.GuardClauses;
 using FrontDesk.Core.Events;
-using PluralsightDdd.SharedKernel;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel;
+using ContosoDdd.SharedKernel.Interfaces;
 
 namespace FrontDesk.Core.ScheduleAggregate
 {

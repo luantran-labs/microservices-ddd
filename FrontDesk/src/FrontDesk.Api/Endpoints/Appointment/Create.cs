@@ -9,8 +9,8 @@ using FrontDesk.Core.SyncedAggregates;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.Logging;
-using PluralsightDdd.SharedKernel;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel;
+using ContosoDdd.SharedKernel.Interfaces;
 using IMapper = AutoMapper.IMapper;
 
 namespace FrontDesk.Api.AppointmentEndpoints

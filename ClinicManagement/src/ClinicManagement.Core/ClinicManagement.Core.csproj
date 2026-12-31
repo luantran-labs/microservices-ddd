@@ -12,13 +12,13 @@
     <PackageReference Include="Ardalis.GuardClauses" />
     <PackageReference Include="Ardalis.Result" />
     <PackageReference Include="MediatR" />
-    <PackageReference Include="PluralsightDdd.SharedKernel" />
     <PackageReference Include="Newtonsoft.Json" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Aggregates\" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\..\..\SharedKernel\src\ContosoDdd.SharedKernel\ContosoDdd.SharedKernel.csproj" />
     <ProjectReference Include="..\ClinicManagement.BlazorShared\ClinicManagement.BlazorShared.csproj" />
   </ItemGroup>
 </Project>

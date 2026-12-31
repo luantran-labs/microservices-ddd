@@ -1,5 +1,5 @@
 ﻿using FrontDesk.Core.ValueObjects;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 
 namespace FrontDesk.Core.SyncedAggregates
 {

@@ -12,9 +12,9 @@
     <PackageReference Include="Ardalis.GuardClauses" />
     <PackageReference Include="Ardalis.Result" />
     <PackageReference Include="MediatR" />
-    <PackageReference Include="PluralsightDdd.SharedKernel" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\..\..\SharedKernel\src\ContosoDdd.SharedKernel\ContosoDdd.SharedKernel.csproj" />
     <ProjectReference Include="..\BlazorShared\BlazorShared.csproj" />
     <ProjectReference Include="..\FrontDesk.Contracts\FrontDesk.Contracts.csproj" />
   </ItemGroup>

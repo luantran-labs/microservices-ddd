@@ -1,5 +1,5 @@
 ﻿using System.Threading.Tasks;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 
 namespace ClinicManagement.Core.Interfaces
 {

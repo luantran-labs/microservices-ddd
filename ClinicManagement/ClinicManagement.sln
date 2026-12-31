@@ -33,6 +33,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Docker", "Docker", "{D24D54
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicManagement.Contracts", "src\ClinicManagement.Contracts\ClinicManagement.Contracts.csproj", "{EC6443DD-0765-40A6-A4B2-0D113F05F52C}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ContosoDdd.SharedKernel", "..\SharedKernel\src\ContosoDdd.SharedKernel\ContosoDdd.SharedKernel.csproj", "{1B00F252-C484-4B6B-8D97-446BD59524EC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -79,6 +81,10 @@ Global
 		{EC6443DD-0765-40A6-A4B2-0D113F05F52C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EC6443DD-0765-40A6-A4B2-0D113F05F52C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EC6443DD-0765-40A6-A4B2-0D113F05F52C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B00F252-C484-4B6B-8D97-446BD59524EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B00F252-C484-4B6B-8D97-446BD59524EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B00F252-C484-4B6B-8D97-446BD59524EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B00F252-C484-4B6B-8D97-446BD59524EC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -94,6 +100,7 @@ Global
 		{EC17AD24-26AA-4C60-86E5-9A8E6E38C3F8} = {214E4075-BCE7-453B-8AFA-AA5BCAFD2E82}
 		{8F84DB29-025D-484F-9C9C-1282C2880A82} = {214E4075-BCE7-453B-8AFA-AA5BCAFD2E82}
 		{EC6443DD-0765-40A6-A4B2-0D113F05F52C} = {214E4075-BCE7-453B-8AFA-AA5BCAFD2E82}
+		{1B00F252-C484-4B6B-8D97-446BD59524EC} = {214E4075-BCE7-453B-8AFA-AA5BCAFD2E82}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {A0C7E985-7329-48F5-BB22-EE0AC55B0F35}

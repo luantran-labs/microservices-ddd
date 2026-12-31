@@ -1,7 +1,7 @@
 ﻿using ClinicManagement.Core.Interfaces;
 using ClinicManagement.Infrastructure.Data;
 using Microsoft.Extensions.DependencyInjection;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel.Interfaces;
 
 namespace ClinicManagement.Infrastructure
 {

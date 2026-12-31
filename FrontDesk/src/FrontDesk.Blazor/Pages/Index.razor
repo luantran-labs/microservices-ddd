@@ -7,7 +7,7 @@
     <label class="width100">
         Client:<br />
         <TelerikComboBox Filterable="true"
-                         ClearButton="false"
+                         ShowClearButton="false"
                          Data="@Clients"
                          Value="@ClientId"
                          ValueField="@nameof(ClientDto.ClientId)"
@@ -21,7 +21,7 @@
     <label class="width100">
         Patient:<br />
         <TelerikComboBox Filterable="true"
-                         ClearButton="false"
+                         ShowClearButton="false"
                          Value="@PatientId"
                          OnChange="@PatientChanged"
                          Data="@Patients"

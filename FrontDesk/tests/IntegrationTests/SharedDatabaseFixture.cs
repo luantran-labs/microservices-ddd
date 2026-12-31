@@ -20,7 +20,7 @@ namespace IntegrationTests
 
     public SharedDatabaseFixture()
     {
-      Connection = new SqlConnection(@"Server=(localdb)\mssqllocaldb;Database=PluralsightDDD.FrontDesk.IntegrationTests;ConnectRetryCount=0");
+      Connection = new SqlConnection(@"Server=(localdb)\mssqllocaldb;Database=ContosoDDD.FrontDesk.IntegrationTests;ConnectRetryCount=0");
 
       Seed();
 

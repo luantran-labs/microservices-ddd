@@ -5,7 +5,7 @@ using ClinicManagement.Core.Aggregates;
 using FastEndpoints;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel.Interfaces;
 using IMapper = AutoMapper.IMapper;
 
 namespace ClinicManagement.Api.ClientEndpoints

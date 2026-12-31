@@ -2,7 +2,7 @@
 using Ardalis.GuardClauses;
 using FrontDesk.Core.Events;
 using FrontDesk.Core.SyncedAggregates;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 
 namespace FrontDesk.Core.ScheduleAggregate
 {

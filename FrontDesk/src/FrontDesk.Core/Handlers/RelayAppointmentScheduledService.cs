@@ -9,7 +9,7 @@ using FrontDesk.Core.SyncedAggregates;
 using FrontDesk.Core.SyncedAggregates.Specifications;
 using MediatR;
 using Microsoft.Extensions.Logging;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel.Interfaces;
 
 namespace FrontDesk.Core.Handlers
 {

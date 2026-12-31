@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
-using PluralsightDdd.SharedKernel;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel;
+using ContosoDdd.SharedKernel.Interfaces;
 
 namespace ClinicManagement.Core.Aggregates
 {

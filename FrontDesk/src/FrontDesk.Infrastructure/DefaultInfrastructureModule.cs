@@ -2,7 +2,7 @@
 using FrontDesk.Infrastructure.Data;
 using FrontDesk.Infrastructure.Messaging;
 using Microsoft.Extensions.DependencyInjection;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel.Interfaces;
 
 namespace FrontDesk.Infrastructure
 {

@@ -7,7 +7,7 @@ using FrontDesk.Core.ScheduleAggregate;
 using FrontDesk.Core.SyncedAggregates;
 using MediatR;
 using Microsoft.EntityFrameworkCore;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 
 namespace FrontDesk.Infrastructure.Data
 {

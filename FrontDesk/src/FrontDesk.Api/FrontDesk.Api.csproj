@@ -94,7 +94,6 @@
     <PackageReference Include="FastEndpoints" />
     <PackageReference Include="FastEndpoints.Swagger" />
     <PackageReference Include="MediatR" />
-    <PackageReference Include="PluralsightDdd.SharedKernel" />
     <PackageReference Include="SixLabors.ImageSharp" />
     <PackageReference Include="Swashbuckle.AspNetCore" />
     <PackageReference Include="Swashbuckle.AspNetCore.Annotations" />
@@ -107,6 +106,7 @@
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\..\..\SharedKernel\src\ContosoDdd.SharedKernel\ContosoDdd.SharedKernel.csproj" />
     <ProjectReference Include="..\..\..\ClinicManagement\src\ClinicManagement.Contracts\ClinicManagement.Contracts.csproj" />
     <ProjectReference Include="..\..\..\VetClinicPublic\src\VetClinicPublic.Contracts\VetClinicPublic.Contracts.csproj" />
     <ProjectReference Include="..\BlazorShared\BlazorShared.csproj" />

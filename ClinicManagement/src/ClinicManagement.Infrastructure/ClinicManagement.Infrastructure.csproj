@@ -7,7 +7,6 @@
     <PackageReference Include="Ardalis.Specification.EntityFrameworkCore" />
     <PackageReference Include="Ardalis.EFCore.Extensions" />
     <PackageReference Include="MassTransit.RabbitMQ" />
-    <PackageReference Include="PluralsightDdd.SharedKernel" />
     <PackageReference Include="SQLite" />
     <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
@@ -16,6 +15,7 @@
     <PackageReference Include="Microsoft.Extensions.ObjectPool" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\..\..\SharedKernel\src\ContosoDdd.SharedKernel\ContosoDdd.SharedKernel.csproj" />
     <ProjectReference Include="..\ClinicManagement.Core\ClinicManagement.Core.csproj" />
   </ItemGroup>
 </Project>

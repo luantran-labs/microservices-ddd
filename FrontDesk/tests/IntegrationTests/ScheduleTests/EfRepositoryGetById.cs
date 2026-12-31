@@ -2,7 +2,7 @@
 using System.Threading.Tasks;
 using FrontDesk.Core.ScheduleAggregate;
 using FrontDesk.Infrastructure.Data;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 using UnitTests.Builders;
 using Xunit;
 

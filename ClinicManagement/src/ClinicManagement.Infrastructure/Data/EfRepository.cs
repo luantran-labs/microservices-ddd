@@ -1,8 +1,8 @@
 ﻿using Ardalis.Specification;
 using Ardalis.Specification.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
-using PluralsightDdd.SharedKernel;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel;
+using ContosoDdd.SharedKernel.Interfaces;
 
 namespace ClinicManagement.Infrastructure.Data
 {

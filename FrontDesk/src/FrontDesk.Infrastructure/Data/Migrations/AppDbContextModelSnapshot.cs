@@ -194,7 +194,7 @@ namespace FrontDesk.Infrastructure.Data.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.OwnsOne("PluralsightDdd.SharedKernel.DateTimeOffsetRange", "TimeRange", b1 =>
+                    b.OwnsOne("ContosoDdd.SharedKernel.DateTimeOffsetRange", "TimeRange", b1 =>
                         {
                             b1.Property<Guid>("AppointmentId")
                                 .HasColumnType("uniqueidentifier");

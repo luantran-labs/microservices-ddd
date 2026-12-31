@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 using Ardalis.Specification;
 using Microsoft.Extensions.Caching.Memory;
 using Microsoft.Extensions.Logging;
-using PluralsightDdd.SharedKernel.Interfaces;
+using ContosoDdd.SharedKernel.Interfaces;
 
 namespace FrontDesk.Infrastructure.Data
 {

@@ -1,6 +1,6 @@
 ﻿using System;
 using FrontDesk.Core.ScheduleAggregate;
-using PluralsightDdd.SharedKernel;
+using ContosoDdd.SharedKernel;
 
 namespace UnitTests.Builders
 {
